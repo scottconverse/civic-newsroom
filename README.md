@@ -1,6 +1,6 @@
 # Civic Newsroom
 
-> **A civic journalism curriculum for anyone with a browser and a question about their city government**
+> **A civic journalism curriculum for anyone with a browser and a question about their city government**. [A Fork Commons project](https://forkcommons.org/local-news.html#in-development).
 
 Nine editorial prompts built to newspaper standards — paste into any AI, no software required. Primary-source grounded. Not a community tool — a journalism tool.
 
